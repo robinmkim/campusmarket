@@ -1,0 +1,4 @@
+# Active only with SPRING_PROFILES_ACTIVE=demo. Seeds synthetic users and listings.
+campusmarket:
+  demo:
+    user-password: ${DEMO_USER_PASSWORD}

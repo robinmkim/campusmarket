@@ -1,0 +1,566 @@
+{
+  "note": "Rough numbers. Load generator, API, PostgreSQL and Redis shared one laptop with whatever else was running; see loadAverage. Not a capacity estimate.",
+  "finishedAt": "2026-12-23T23:05:38.644Z",
+  "machine": {
+    "cpu": "Apple M1 Pro",
+    "cores": 10,
+    "memoryGB": 16,
+    "os": "darwin 25.6.0",
+    "node": "v22.15.0",
+    "docker": "Docker 28.3.0 with 10 CPUs and 8218034176 bytes; API container limited to 768 MB",
+    "loadAverage": {
+      "beforeStackStarted": "2.70 6.50 7.92",
+      "beforeWarmup": [
+        5.35,
+        6.78,
+        7.97
+      ],
+      "afterwards": [
+        25.4,
+        11.79,
+        9.73
+      ]
+    }
+  },
+  "settings": {
+    "apiInstances": 1,
+    "users": 60,
+    "listings": 3000,
+    "warmupSeconds": 10,
+    "secondsPerLevel": 8,
+    "latencyUnit": "ms"
+  },
+  "scenarios": [
+    {
+      "scenario": "reads",
+      "concurrency": 10,
+      "seconds": 8,
+      "requestsPerSecond": 2094.3,
+      "requests": 16761,
+      "failed": 0,
+      "statuses": {
+        "200": 16761
+      },
+      "p50": 4.2,
+      "p95": 9,
+      "p99": 13.8,
+      "max": 27,
+      "byOperation": {
+        "browse": {
+          "requests": 6734,
+          "failed": 0,
+          "statuses": {
+            "200": 6734
+          },
+          "p50": 3.9,
+          "p95": 9,
+          "p99": 13.7,
+          "max": 27
+        },
+        "search": {
+          "requests": 4121,
+          "failed": 0,
+          "statuses": {
+            "200": 4121
+          },
+          "p50": 5.4,
+          "p95": 11.1,
+          "p99": 16.4,
+          "max": 23.1
+        },
+        "filter": {
+          "requests": 2542,
+          "failed": 0,
+          "statuses": {
+            "200": 2542
+          },
+          "p50": 4.2,
+          "p95": 8.2,
+          "p99": 11.3,
+          "max": 21.3
+        },
+        "detail": {
+          "requests": 3364,
+          "failed": 0,
+          "statuses": {
+            "200": 3364
+          },
+          "p50": 2.6,
+          "p95": 6.2,
+          "p99": 8.9,
+          "max": 20.7
+        }
+      }
+    },
+    {
+      "scenario": "reads",
+      "concurrency": 50,
+      "seconds": 8,
+      "requestsPerSecond": 2980.5,
+      "requests": 23877,
+      "failed": 0,
+      "statuses": {
+        "200": 23877
+      },
+      "p50": 15.7,
+      "p95": 29.9,
+      "p99": 38.8,
+      "max": 91.3,
+      "byOperation": {
+        "browse": {
+          "requests": 9555,
+          "failed": 0,
+          "statuses": {
+            "200": 9555
+          },
+          "p50": 15.8,
+          "p95": 29.8,
+          "p99": 39.4,
+          "max": 62.8
+        },
+        "search": {
+          "requests": 5980,
+          "failed": 0,
+          "statuses": {
+            "200": 5980
+          },
+          "p50": 17.6,
+          "p95": 32.1,
+          "p99": 41,
+          "max": 91.3
+        },
+        "filter": {
+          "requests": 3503,
+          "failed": 0,
+          "statuses": {
+            "200": 3503
+          },
+          "p50": 16.2,
+          "p95": 30.1,
+          "p99": 38.2,
+          "max": 62.9
+        },
+        "detail": {
+          "requests": 4839,
+          "failed": 0,
+          "statuses": {
+            "200": 4839
+          },
+          "p50": 12.6,
+          "p95": 24.9,
+          "p99": 33.2,
+          "max": 53.7
+        }
+      }
+    },
+    {
+      "scenario": "reads",
+      "concurrency": 100,
+      "seconds": 8,
+      "requestsPerSecond": 2734.9,
+      "requests": 21967,
+      "failed": 0,
+      "statuses": {
+        "200": 21967
+      },
+      "p50": 31.7,
+      "p95": 77.2,
+      "p99": 103,
+      "max": 190.7,
+      "byOperation": {
+        "browse": {
+          "requests": 8850,
+          "failed": 0,
+          "statuses": {
+            "200": 8850
+          },
+          "p50": 32.4,
+          "p95": 77.7,
+          "p99": 103.3,
+          "max": 190.7
+        },
+        "search": {
+          "requests": 5575,
+          "failed": 0,
+          "statuses": {
+            "200": 5575
+          },
+          "p50": 33.7,
+          "p95": 80.3,
+          "p99": 105,
+          "max": 162.4
+        },
+        "filter": {
+          "requests": 3209,
+          "failed": 0,
+          "statuses": {
+            "200": 3209
+          },
+          "p50": 33.6,
+          "p95": 78.7,
+          "p99": 105.6,
+          "max": 149.7
+        },
+        "detail": {
+          "requests": 4333,
+          "failed": 0,
+          "statuses": {
+            "200": 4333
+          },
+          "p50": 27.3,
+          "p95": 70,
+          "p99": 93.9,
+          "max": 164.7
+        }
+      }
+    },
+    {
+      "scenario": "mixed",
+      "concurrency": 10,
+      "seconds": 8.1,
+      "requestsPerSecond": 1566.9,
+      "requests": 12683,
+      "failed": 0,
+      "statuses": {
+        "200": 10272,
+        "201": 1381,
+        "204": 1030
+      },
+      "p50": 4.7,
+      "p95": 10.8,
+      "p99": 32.9,
+      "max": 405.8,
+      "byOperation": {
+        "browse": {
+          "requests": 3789,
+          "failed": 0,
+          "statuses": {
+            "200": 3789
+          },
+          "p50": 4.7,
+          "p95": 10.3,
+          "p99": 36.4,
+          "max": 393.1
+        },
+        "search": {
+          "requests": 2404,
+          "failed": 0,
+          "statuses": {
+            "200": 2404
+          },
+          "p50": 5.7,
+          "p95": 12.6,
+          "p99": 36.3,
+          "max": 405.8
+        },
+        "filter": {
+          "requests": 1396,
+          "failed": 0,
+          "statuses": {
+            "200": 1396
+          },
+          "p50": 5,
+          "p95": 11.6,
+          "p99": 32.2,
+          "max": 404.1
+        },
+        "detail": {
+          "requests": 1921,
+          "failed": 0,
+          "statuses": {
+            "200": 1921
+          },
+          "p50": 3,
+          "p95": 8.4,
+          "p99": 18.6,
+          "max": 204.8
+        },
+        "favorite": {
+          "requests": 1030,
+          "failed": 0,
+          "statuses": {
+            "204": 1030
+          },
+          "p50": 3.8,
+          "p95": 9.6,
+          "p99": 22.3,
+          "max": 294.3
+        },
+        "sendMessage": {
+          "requests": 986,
+          "failed": 0,
+          "statuses": {
+            "201": 986
+          },
+          "p50": 5.2,
+          "p95": 12.2,
+          "p99": 52.9,
+          "max": 381.7
+        },
+        "readMessages": {
+          "requests": 762,
+          "failed": 0,
+          "statuses": {
+            "200": 762
+          },
+          "p50": 3.1,
+          "p95": 7.9,
+          "p99": 14.5,
+          "max": 30.9
+        },
+        "post": {
+          "requests": 395,
+          "failed": 0,
+          "statuses": {
+            "201": 395
+          },
+          "p50": 4.8,
+          "p95": 10.2,
+          "p99": 36.4,
+          "max": 321.5
+        }
+      }
+    },
+    {
+      "scenario": "mixed",
+      "concurrency": 50,
+      "seconds": 8,
+      "requestsPerSecond": 2319.1,
+      "requests": 18592,
+      "failed": 0,
+      "statuses": {
+        "200": 15069,
+        "201": 1995,
+        "204": 1528
+      },
+      "p50": 18.9,
+      "p95": 43.1,
+      "p99": 64.8,
+      "max": 164.4,
+      "byOperation": {
+        "browse": {
+          "requests": 5464,
+          "failed": 0,
+          "statuses": {
+            "200": 5464
+          },
+          "p50": 18.9,
+          "p95": 43.2,
+          "p99": 65.7,
+          "max": 152.3
+        },
+        "search": {
+          "requests": 3487,
+          "failed": 0,
+          "statuses": {
+            "200": 3487
+          },
+          "p50": 22.1,
+          "p95": 46.1,
+          "p99": 69.1,
+          "max": 164.4
+        },
+        "filter": {
+          "requests": 2110,
+          "failed": 0,
+          "statuses": {
+            "200": 2110
+          },
+          "p50": 19.1,
+          "p95": 45,
+          "p99": 72.8,
+          "max": 143.9
+        },
+        "detail": {
+          "requests": 2873,
+          "failed": 0,
+          "statuses": {
+            "200": 2873
+          },
+          "p50": 14.5,
+          "p95": 35.1,
+          "p99": 55.5,
+          "max": 141.2
+        },
+        "favorite": {
+          "requests": 1528,
+          "failed": 0,
+          "statuses": {
+            "204": 1528
+          },
+          "p50": 17.9,
+          "p95": 39.7,
+          "p99": 59.2,
+          "max": 142.5
+        },
+        "sendMessage": {
+          "requests": 1415,
+          "failed": 0,
+          "statuses": {
+            "201": 1415
+          },
+          "p50": 23,
+          "p95": 49.4,
+          "p99": 69.2,
+          "max": 144.2
+        },
+        "readMessages": {
+          "requests": 1135,
+          "failed": 0,
+          "statuses": {
+            "200": 1135
+          },
+          "p50": 14.9,
+          "p95": 35.5,
+          "p99": 54.5,
+          "max": 128.6
+        },
+        "post": {
+          "requests": 580,
+          "failed": 0,
+          "statuses": {
+            "201": 580
+          },
+          "p50": 21.1,
+          "p95": 44.5,
+          "p99": 64.6,
+          "max": 143.2
+        }
+      }
+    },
+    {
+      "scenario": "mixed",
+      "concurrency": 100,
+      "seconds": 8,
+      "requestsPerSecond": 2242.1,
+      "requests": 18015,
+      "failed": 0,
+      "statuses": {
+        "200": 14624,
+        "201": 1924,
+        "204": 1467
+      },
+      "p50": 36.2,
+      "p95": 107,
+      "p99": 168.9,
+      "max": 350.5,
+      "byOperation": {
+        "browse": {
+          "requests": 5425,
+          "failed": 0,
+          "statuses": {
+            "200": 5425
+          },
+          "p50": 36.3,
+          "p95": 110.2,
+          "p99": 170.9,
+          "max": 350
+        },
+        "search": {
+          "requests": 3311,
+          "failed": 0,
+          "statuses": {
+            "200": 3311
+          },
+          "p50": 41.6,
+          "p95": 117.2,
+          "p99": 173.2,
+          "max": 282.2
+        },
+        "filter": {
+          "requests": 2065,
+          "failed": 0,
+          "statuses": {
+            "200": 2065
+          },
+          "p50": 38.3,
+          "p95": 106.9,
+          "p99": 165.1,
+          "max": 294.4
+        },
+        "detail": {
+          "requests": 2733,
+          "failed": 0,
+          "statuses": {
+            "200": 2733
+          },
+          "p50": 30,
+          "p95": 91.4,
+          "p99": 148.8,
+          "max": 213.6
+        },
+        "favorite": {
+          "requests": 1467,
+          "failed": 0,
+          "statuses": {
+            "204": 1467
+          },
+          "p50": 32.8,
+          "p95": 106.3,
+          "p99": 172,
+          "max": 350.5
+        },
+        "sendMessage": {
+          "requests": 1372,
+          "failed": 0,
+          "statuses": {
+            "201": 1372
+          },
+          "p50": 40.7,
+          "p95": 111,
+          "p99": 175.1,
+          "max": 221.9
+        },
+        "readMessages": {
+          "requests": 1090,
+          "failed": 0,
+          "statuses": {
+            "200": 1090
+          },
+          "p50": 29.1,
+          "p95": 89.2,
+          "p99": 148.1,
+          "max": 331.6
+        },
+        "post": {
+          "requests": 552,
+          "failed": 0,
+          "statuses": {
+            "201": 552
+          },
+          "p50": 37.4,
+          "p95": 128.1,
+          "p99": 179.8,
+          "max": 243.6
+        }
+      }
+    }
+  ],
+  "liveDelivery": {
+    "sockets": 50,
+    "requests": 500,
+    "failed": 0,
+    "statuses": {
+      "200": 500
+    },
+    "p50": 45.8,
+    "p95": 80.8,
+    "p99": 87.3,
+    "max": 94.5,
+    "lostPositions": []
+  },
+  "concurrentAccepts": {
+    "rounds": 20,
+    "offersPerRound": 50,
+    "violations": [],
+    "requests": 1000,
+    "statuses": {
+      "200": 20,
+      "409": 980
+    },
+    "p50": 27,
+    "p95": 62.2,
+    "p99": 100.5,
+    "max": 109
+  }
+}

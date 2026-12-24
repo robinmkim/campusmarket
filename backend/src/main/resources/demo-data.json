@@ -1,0 +1,203 @@
+{
+  "people": {
+    "ava.demo": "Ava Demo",
+    "ben.demo": "Ben Demo",
+    "chloe.demo": "Chloe Demo",
+    "dev.demo": "Dev Demo",
+    "elena.demo": "Elena Demo"
+  },
+  "listings": [
+    {
+      "seller": "ava.demo",
+      "category": "furniture",
+      "title": "Desk that survived two moves",
+      "description": "Solid pine, 120 by 60 cm. One corner is dented and one drawer sticks in humid weather. Comes apart with a hex key, which I will include.",
+      "condition": "GOOD",
+      "priceCents": 4500
+    },
+    {
+      "seller": "ben.demo",
+      "category": "textbooks",
+      "title": "Linear algebra textbook, 5th edition",
+      "description": "Highlighted through chapter four, then I started using a pencil. No missing pages.",
+      "condition": "GOOD",
+      "priceCents": 2800
+    },
+    {
+      "seller": "chloe.demo",
+      "category": "bikes",
+      "title": "Steel commuter bike, 54 cm frame",
+      "description": "New chain and brake pads this autumn. Rear rack included. Come and ride it around the quad first.",
+      "condition": "GOOD",
+      "priceCents": 14000
+    },
+    {
+      "seller": "dev.demo",
+      "category": "electronics",
+      "title": "24 inch monitor with HDMI cable",
+      "description": "1080p, no dead pixels. The stand tilts but does not change height.",
+      "condition": "LIKE_NEW",
+      "priceCents": 7500
+    },
+    {
+      "seller": "elena.demo",
+      "category": "kitchen",
+      "title": "Rice cooker, makes about six cups",
+      "description": "Used weekly for a year. The inner pot has light scratches. Measuring cup included.",
+      "condition": "GOOD",
+      "priceCents": 1800
+    },
+    {
+      "seller": "ava.demo",
+      "category": "clothing",
+      "title": "Winter parka, women's medium",
+      "description": "Warm enough for the walk across the bridge in January. All zips work.",
+      "condition": "LIKE_NEW",
+      "priceCents": 5500
+    },
+    {
+      "seller": "ben.demo",
+      "category": "electronics",
+      "title": "Graphing calculator, batteries included",
+      "description": "Allowed in every exam I have taken it to. Slide cover has a sticker I could not remove.",
+      "condition": "GOOD",
+      "priceCents": 4000
+    },
+    {
+      "seller": "chloe.demo",
+      "category": "furniture",
+      "title": "Floor lamp with three brightness levels",
+      "description": "About 160 cm tall. Bulb included. Much kinder than the ceiling light in a dorm.",
+      "condition": "LIKE_NEW",
+      "priceCents": 2000
+    },
+    {
+      "seller": "dev.demo",
+      "category": "textbooks",
+      "title": "Organic chemistry text and model kit",
+      "description": "Selling together. All the carbon atoms are present, one hydrogen is missing.",
+      "condition": "FAIR",
+      "priceCents": 3500
+    },
+    {
+      "seller": "elena.demo",
+      "category": "bikes",
+      "title": "U-lock with two keys",
+      "description": "Fits a 54 cm frame and a standard rack. No rust.",
+      "condition": "GOOD",
+      "priceCents": 1500
+    },
+    {
+      "seller": "ava.demo",
+      "category": "kitchen",
+      "title": "Set of four mugs",
+      "description": "No chips. One is slightly larger than the others and I cannot explain why.",
+      "condition": "GOOD",
+      "priceCents": 600
+    },
+    {
+      "seller": "ben.demo",
+      "category": "clothing",
+      "title": "Formal shoes, size 43",
+      "description": "Worn for three interviews and one wedding.",
+      "condition": "LIKE_NEW",
+      "priceCents": 3200
+    },
+    {
+      "seller": "chloe.demo",
+      "category": "textbooks",
+      "title": "Intro to statistics, loose-leaf in binder",
+      "description": "Complete. The access code has been used, so this is just the book.",
+      "condition": "GOOD",
+      "priceCents": 1200
+    },
+    {
+      "seller": "dev.demo",
+      "category": "furniture",
+      "title": "Two-shelf bookcase",
+      "description": "Fits under a standard dorm window. Holds more than it looks like it should.",
+      "condition": "GOOD",
+      "priceCents": 1700
+    },
+    {
+      "seller": "elena.demo",
+      "category": "electronics",
+      "title": "Wireless keyboard and mouse",
+      "description": "Uses one USB receiver for both. Space bar is a little loud.",
+      "condition": "GOOD",
+      "priceCents": 1600
+    },
+    {
+      "seller": "ava.demo",
+      "category": "textbooks",
+      "title": "Microeconomics problem sets, workbook",
+      "description": "Answers are in pencil and can be erased. Some of them should be.",
+      "condition": "FAIR",
+      "priceCents": 800
+    },
+    {
+      "seller": "ben.demo",
+      "category": "kitchen",
+      "title": "Cast iron pan, 26 cm",
+      "description": "Seasoned and ready to use. Heavy.",
+      "condition": "GOOD",
+      "priceCents": 2200
+    },
+    {
+      "seller": "chloe.demo",
+      "category": "clothing",
+      "title": "Rain jacket, men's large",
+      "description": "Packs into its own pocket. Tested thoroughly in October.",
+      "condition": "GOOD",
+      "priceCents": 2600
+    },
+    {
+      "seller": "dev.demo",
+      "category": "bikes",
+      "title": "Helmet, adjustable, 55 to 61 cm",
+      "description": "Never been in a crash. Bought in September and then I got a bus pass.",
+      "condition": "NEW",
+      "priceCents": 2400
+    },
+    {
+      "seller": "elena.demo",
+      "category": "furniture",
+      "title": "Folding chair, set of two",
+      "description": "For when more than one person visits.",
+      "condition": "GOOD",
+      "priceCents": 1400
+    },
+    {
+      "seller": "ava.demo",
+      "category": "electronics",
+      "title": "Noise-reducing headphones",
+      "description": "Battery lasts about a day. Ear pads replaced this year. Carrying case included.",
+      "condition": "GOOD",
+      "priceCents": 6000
+    },
+    {
+      "seller": "ben.demo",
+      "category": "furniture",
+      "title": "Free: moving boxes, about fifteen",
+      "description": "Flattened and dry. Pick up before Friday or they go to recycling.",
+      "condition": "FAIR",
+      "priceCents": 0
+    },
+    {
+      "seller": "chloe.demo",
+      "category": "kitchen",
+      "title": "Electric kettle, 1.7 litres",
+      "description": "Descaled last week. Turns itself off, which some do not.",
+      "condition": "GOOD",
+      "priceCents": 1300
+    },
+    {
+      "seller": "dev.demo",
+      "category": "clothing",
+      "title": "Campus hoodie, small, unworn",
+      "description": "Wrong size, tag still on.",
+      "condition": "NEW",
+      "priceCents": 2500
+    }
+  ]
+}
